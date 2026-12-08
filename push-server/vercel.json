@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "api/tick.js": { "maxDuration": 60 },
+    "api/register.js": { "maxDuration": 20 },
+    "api/check.js": { "maxDuration": 20 }
+  },
+  "schedules": {
+    "daily-push": {
+      "schedule": "*/15 * * * *",
+      "path": "/api/tick",
+      "requestMethod": "GET"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "money-hop-push",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Money Hop daily push (Sun-Fri) via FCM HTTP v1. Vercel Hobby (free): Functions + Schedules + private Blob.",
+  "engines": { "node": ">=20" },
+  "dependencies": { "@vercel/blob": "2.9.0" },
+  "scripts": { "test": "node --test scripts/logic.test.mjs" }
+}

@@ -1,0 +1,3 @@
+{
+  "functions": { "api/nabi.ts": { "maxDuration": 30 } }
+}

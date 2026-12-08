@@ -1,0 +1,82 @@
+{
+  "expo": {
+    "name": "Money Hop",
+    "slug": "money-hop",
+    "version": "2.2.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "scheme": "moneyhop",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.noam.moneyhop"
+    },
+    "android": {
+      "package": "com.noam.moneyhop",
+      "versionCode": 13,
+      "adaptiveIcon": {
+        "backgroundColor": "#041C34",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "blockedPermissions": [
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ],
+      "permissions": [
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.SCHEDULE_EXACT_ALARM",
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        "android.permission.VIBRATE",
+        "android.permission.WAKE_LOCK",
+        "android.permission.INTERNET"
+      ],
+      "googleServicesFile": "./google-services.json"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "name": "Money Hop",
+      "shortName": "Money Hop",
+      "themeColor": "#041C34",
+      "backgroundColor": "#041C34"
+    },
+    "plugins": [
+      "expo-localization",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#041C34"
+        }
+      ],
+      "expo-background-task",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/android-icon-monochrome.png",
+          "color": "#E8B84A",
+          "defaultChannel": "money-hop-alerts"
+        }
+      ],
+      "@react-native-community/datetimepicker",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "useLegacyPackaging": true
+          }
+        }
+      ]
+    ],
+    "extra": {
+      "supportsRTL": true,
+      "nabiEndpoint": "",
+      "pushEndpoint": "https://money-hop-push.vercel.app"
+    }
+  }
+}

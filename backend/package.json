@@ -1,0 +1,7 @@
+{
+  "name": "money-hop-nabi-proxy",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Optional proxy for the Nabi chat screen. Not deployed. No secrets in this repo.",
+  "engines": { "node": ">=20" }
+}
